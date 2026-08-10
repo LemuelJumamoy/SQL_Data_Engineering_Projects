@@ -1,3 +1,4 @@
+-- duckdb dw_marts.duckdb
 -- Step 1: DW -- Create star schema tables
 
 DROP TABLE IF EXISTS skills_job_dim;
